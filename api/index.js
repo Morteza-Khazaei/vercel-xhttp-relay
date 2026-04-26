@@ -1,5 +1,4 @@
-export const config = { runtime: "edge" };
-
+// Node.js runtime
 const TARGET_BASE = (process.env.TARGET_DOMAIN || "").replace(/\/$/, "");
 
 const STRIP_HEADERS = new Set([
